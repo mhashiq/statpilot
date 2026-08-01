@@ -1,0 +1,113 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "statpilot"
+version = "0.1.2"
+description = "Automated, transparent statistical analysis for researchers — picks the right test, explains why, and generates a publication-ready report."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Md Mehedi Hassan" }]
+keywords = [
+    "statistics",
+    "data analysis",
+    "hypothesis testing",
+    "ANOVA",
+    "t-test",
+    "automated statistics",
+    "research",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Typing :: Typed",
+]
+dependencies = [
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+    "rich>=13.0",
+    "click>=8.1",
+    "jinja2>=3.1",
+    "scikit-posthocs>=0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+    "mkdocs>=1.5",
+    "mkdocs-material>=9.0",
+    "mkdocstrings[python]>=0.25",
+    "ipykernel",
+    "nbformat",
+]
+docs = [
+    "mkdocs>=1.5",
+    "mkdocs-material>=9.0",
+    "mkdocstrings[python]>=0.25",
+]
+
+[project.scripts]
+statpilot = "statpilot.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mhashiq/statpilot"
+Documentation = "https://statpilot.readthedocs.io"
+Repository = "https://github.com/mhashiq/statpilot"
+"Bug Tracker" = "https://github.com/mhashiq/statpilot/issues"
+Changelog = "https://github.com/mhashiq/statpilot/blob/main/CHANGELOG.md"
+"AuthBrain" = "https://www.authbrain.io"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["statpilot*"]
+
+[tool.setuptools.package-data]
+statpilot = ["templates/*.j2", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -v"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "N"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.coverage.run]
+source = ["statpilot"]
+omit = ["statpilot/templates/*", "tests/*"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
