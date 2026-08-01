@@ -6,7 +6,8 @@
 [![Python Version](https://img.shields.io/pypi/pyversions/statpilot.svg)](https://pypi.org/project/statpilot/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Developed by AuthBrain](https://img.shields.io/badge/Developed%20by-AuthBrain-indigo.svg)](https://www.authbrain.io)
-[![CI](https://github.com/mhashiq/statpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/mhashiq/statpilot/actions)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-mhashiq%2Fstatpilot-black?logo=github)](https://github.com/mhashiq/statpilot)
+[![CI Build](https://github.com/mhashiq/statpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/mhashiq/statpilot/actions)
 
 Developed by **[AuthBrain](https://www.authbrain.io)** • Created & Maintained by **Md Mehedi Hassan**
 
@@ -14,7 +15,7 @@ Developed by **[AuthBrain](https://www.authbrain.io)** • Created & Maintained 
 
 ## 🌟 Overview
 
-**StatPilot** simplifies statistical workflows for data scientists and academic researchers by automating group comparisons. 
+**StatPilot** simplifies statistical workflows for data scientists and academic researchers by automating group comparisons.
 
 Instead of manually checking assumptions across multiple statistical software tools, StatPilot evaluates your dataset's distribution, runs assumption diagnostics (Shapiro-Wilk normality and Levene's test for variance homogeneity), selects the appropriate parametric or non-parametric test, computes effect sizes, and outputs a transparent, audit-ready report.
 
@@ -24,6 +25,16 @@ Instead of manually checking assumptions across multiple statistical software to
 - 📊 **Rich Terminal Summaries & Plots**: Clean terminal tables via Rich, and publication-ready distribution plots via Seaborn.
 - 📄 **Publication-Ready Markdown Reports**: Export full statistical write-ups directly for academic manuscripts.
 - 🛠️ **CLI & Python API**: Use StatPilot seamlessly in Python scripts, Jupyter notebooks, or directly from the terminal.
+
+---
+
+## 🔗 Quick Links
+
+- 📦 **PyPI Package**: [https://pypi.org/project/statpilot/](https://pypi.org/project/statpilot/)
+- 💻 **GitHub Repository**: [https://github.com/mhashiq/statpilot](https://github.com/mhashiq/statpilot)
+- 🐛 **Issue Tracker**: [https://github.com/mhashiq/statpilot/issues](https://github.com/mhashiq/statpilot/issues)
+- 📖 **Documentation**: [https://statpilot.readthedocs.io](https://statpilot.readthedocs.io)
+- 🏢 **Developer Site**: [https://www.authbrain.io](https://www.authbrain.io)
 
 ---
 
@@ -113,43 +124,49 @@ StatPilot automates assumption testing and selects tests according to standard s
 
 ---
 
-## 🤝 Contributing
+## 🤝 How to Contribute
 
-Contributions are warmly welcomed! Whether reporting bugs, suggesting features, or writing tests, follow these steps to contribute:
+Contributions are warmly welcomed! You can contribute code, documentation, bug fixes, or new statistical methods.
 
-### Local Development Setup
+### Step-by-Step Contribution Guide
 
-1. **Fork and clone the repository**:
+1. **Fork the GitHub Repository**:
+   Navigate to [https://github.com/mhashiq/statpilot](https://github.com/mhashiq/statpilot) and click **Fork**.
+
+2. **Clone your fork locally**:
    ```bash
    git clone https://github.com/mhashiq/statpilot.git
    cd statpilot
    ```
 
-2. **Set up virtual environment & install dev dependencies**:
+3. **Set up a development environment**:
    ```bash
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    pip install -e ".[dev]"
    ```
 
-3. **Run tests & linting**:
+4. **Make changes and run tests**:
    ```bash
    pytest
    ruff check .
    ruff format .
    ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for full guidelines.
+5. **Submit a Pull Request**:
+   Push your changes to a feature branch on your fork and open a Pull Request against `main`.
+
+For more details, check out our full [CONTRIBUTING.md](https://github.com/mhashiq/statpilot/blob/main/CONTRIBUTING.md) guide.
 
 ---
 
-## 👥 Authors & Credits
+## 👥 Authors & Organization Credits
 
-- **Creator & Main Maintainer**: **Md Mehedi Hassan** ([@mhashiq](https://github.com/mhashiq))
-- **Organization & Lead Development**: **[AuthBrain](https://www.authbrain.io)**
+- **Author & Maintainer**: **Md Mehedi Hassan** ([GitHub: @mhashiq](https://github.com/mhashiq))
+- **Developed by**: **[AuthBrain](https://www.authbrain.io)**
 
 ---
 
 ## 📄 License
 
-StatPilot is open-source software licensed under the **[MIT License](LICENSE)**.
+StatPilot is open-source software licensed under the **[MIT License](https://github.com/mhashiq/statpilot/blob/main/LICENSE)**.

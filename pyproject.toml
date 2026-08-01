@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "statpilot"
-version = "0.1.2"
+version = "1.1.0"
 description = "Automated, transparent statistical analysis for researchers — picks the right test, explains why, and generates a publication-ready report."
 readme = "README.md"
 license = { text = "MIT" }

@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.0] — 2026-08-02
+
+### Added
+- Major release update to **v1.1.0**.
+- Expanded PyPI UI documentation with full GitHub integration links, contribution instructions, issue reporting workflow, and developer credits for **Md Mehedi Hassan** & **AuthBrain**.
+
+---
+
 ## [0.1.2] — 2026-08-02
 
 ### Changed

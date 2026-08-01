@@ -21,7 +21,7 @@ from statpilot._compare import compare
 from statpilot._result import StatPilotResult
 from statpilot.preprocessing.validate import validate
 
-__version__ = "0.1.2"
+__version__ = "1.1.0"
 __author__ = "Md Mehedi Hassan (AuthBrain)"
 __license__ = "MIT"
 
